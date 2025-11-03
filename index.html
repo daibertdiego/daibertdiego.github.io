@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title></title>
+    <link href="css/style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <fieldset id="mode-switcher" class="radio-switch">
+          <legend>Select a color mode:</legend>
+          <input
+            type="radio"
+            name="color-scheme"
+            id="light"
+            value="light"
+            checked
+          />
+          <label for="light">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+              <path
+                d="M232.6 56.1C225.9 51.7 217.5 50.9 210.1 53.9C202.7 56.9 197.4 63.5 195.9 71.3L175 174.6L71.7 195.4C63.9 197 57.3 202.4 54.3 209.7C51.3 217 52.1 225.5 56.5 232.2L114.7 320L56.5 407.8C52.1 414.5 51.3 422.9 54.3 430.3C57.3 437.7 63.9 443.1 71.7 444.6L175 465.4L195.9 568.7C197.5 576.5 202.9 583.1 210.2 586.1C217.5 589.1 226 588.3 232.7 583.9L320.5 525.7L408.3 583.9C415 588.3 423.4 589.1 430.8 586.1C438.2 583.1 443.6 576.5 445.1 568.7L466 465.5L569.2 444.6C577 443 583.6 437.6 586.6 430.3C589.6 423 588.8 414.5 584.4 407.8L526.2 320L584.4 232.2C588.8 225.5 589.6 217.1 586.6 209.7C583.6 202.3 577 196.9 569.2 195.4L465.8 174.6L445 71.3C443.4 63.5 438 57 430.6 53.9C423.2 50.8 414.8 51.7 408.1 56.1L320.4 114.3L232.6 56.1zM218.9 199.7L235.9 115.8L307.2 163.1C315.2 168.4 325.7 168.4 333.7 163.1L405 115.8L422 199.7C423.9 209.2 431.3 216.5 440.8 218.5L524.7 235.5L477.4 306.8C472.1 314.8 472.1 325.3 477.4 333.3L524.7 404.6L440.8 421.6C431.3 423.5 423.9 430.9 422 440.4L405 524.3L333.7 477C325.7 471.7 315.2 471.7 307.2 477L235.9 524.3L218.9 440.4C217 430.9 209.6 423.5 200.1 421.6L116.2 404.6L163.5 333.3C168.8 325.3 168.8 314.8 163.5 306.8L116.2 235.5L200.1 218.5C209.6 216.6 216.9 209.2 218.9 199.7zM271.6 320C271.6 293.3 293.3 271.6 320 271.6C346.7 271.6 368.4 293.3 368.4 320C368.4 346.7 346.7 368.4 320 368.4C293.3 368.4 271.6 346.7 271.6 320zM416.4 320C416.4 266.8 373.2 223.6 320 223.6C266.8 223.6 223.6 266.8 223.6 320C223.6 373.2 266.8 416.4 320 416.4C373.2 416.4 416.4 373.2 416.4 320z"
+              />
+            </svg>
+          </label>
+
+          <input type="radio" name="color-scheme" id="dark" value="dark" />
+          <label for="dark">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+              <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+              <path
+                d="M303.3 112.7C196.2 121.2 112 210.8 112 320C112 434.9 205.1 528 320 528C353.3 528 384.7 520.2 412.6 506.3C309.2 482.9 232 390.5 232 280C232 214.2 259.4 154.9 303.3 112.7zM64 320C64 178.6 178.6 64 320 64C339.4 64 358.4 66.2 376.7 70.3C386.6 72.5 394 80.8 395.2 90.8C396.4 100.8 391.2 110.6 382.1 115.2C321.5 145.4 280 207.9 280 280C280 381.6 362.4 464 464 464C469 464 473.9 463.8 478.8 463.4C488.9 462.6 498.4 468.2 502.6 477.5C506.8 486.8 504.6 497.6 497.3 504.6C451.3 548.8 388.8 576 320 576C178.6 576 64 461.4 64 320z"
+              />
+            </svg>
+            <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+          </label>
+        </fieldset>
+      </header>
+      <article class="main-article">
+        <div class="text">
+          <h2>Software Engineer</h2>
+          <h1>Diego Daibert</h1>
+
+          <p>
+            I’m a software engineer and technology leader passionate about
+            building systems that solve real-world problems through clean
+            architecture, automation, and great user experience. I currently
+            serve as CTO at United Futsal, where I built VAULT 3.0 — a platform
+            that powers competitions worldwide, managing clubs, players,
+            referees, and events with real-time data, AI-powered verification,
+            and gamified leaderboards.
+          </p>
+          <p>
+            Before that, I worked on large-scale data and streaming systems at
+            Optum and CHS, helping teams deliver more reliable and insightful
+            data pipelines using Kafka, Snowflake, and DBT. Earlier in my
+            career, I led development on a vulnerability management platform at
+            IBLISS Digital Security, serving enterprise clients across
+            aerospace, finance, and telecom.
+          </p>
+          <p>
+            I hold a B.S. in Computer Science and a postgraduate degree in Cloud
+            Computing, and I'm certified in Kafka, Snowflake, and Machine
+            Learning. Outside of tech, I spent over 20 years competing in
+            Taekwondo, representing Brazil as a national team athlete — an
+            experience that shaped how I approach leadership, focus, and
+            continuous improvement.
+          </p>
+
+          <ul class="icons">
+            <li>
+              <a
+                href="https://www.linkedin.com/in/diego-daibert/"
+                target="_blank"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                  <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                  <path
+                    d="M160 96C124.7 96 96 124.7 96 160L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 160C544 124.7 515.3 96 480 96L160 96zM165 266.2L231.5 266.2L231.5 480L165 480L165 266.2zM236.7 198.5C236.7 219.8 219.5 237 198.2 237C176.9 237 159.7 219.8 159.7 198.5C159.7 177.2 176.9 160 198.2 160C219.5 160 236.7 177.2 236.7 198.5zM413.9 480L413.9 376C413.9 351.2 413.4 319.3 379.4 319.3C344.8 319.3 339.5 346.3 339.5 374.2L339.5 480L273.1 480L273.1 266.2L336.8 266.2L336.8 295.4L337.7 295.4C346.6 278.6 368.3 260.9 400.6 260.9C467.8 260.9 480.3 305.2 480.3 362.8L480.3 480L413.9 480z"
+                    class="social"
+                  />
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://github.com/daibertdiego" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                  <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                  <path
+                    d="M237.9 461.4C237.9 463.4 235.6 465 232.7 465C229.4 465.3 227.1 463.7 227.1 461.4C227.1 459.4 229.4 457.8 232.3 457.8C235.3 457.5 237.9 459.1 237.9 461.4zM206.8 456.9C206.1 458.9 208.1 461.2 211.1 461.8C213.7 462.8 216.7 461.8 217.3 459.8C217.9 457.8 216 455.5 213 454.6C210.4 453.9 207.5 454.9 206.8 456.9zM251 455.2C248.1 455.9 246.1 457.8 246.4 460.1C246.7 462.1 249.3 463.4 252.3 462.7C255.2 462 257.2 460.1 256.9 458.1C256.6 456.2 253.9 454.9 251 455.2zM316.8 72C178.1 72 72 177.3 72 316C72 426.9 141.8 521.8 241.5 555.2C254.3 557.5 258.8 549.6 258.8 543.1C258.8 536.9 258.5 502.7 258.5 481.7C258.5 481.7 188.5 496.7 173.8 451.9C173.8 451.9 162.4 422.8 146 415.3C146 415.3 123.1 399.6 147.6 399.9C147.6 399.9 172.5 401.9 186.2 425.7C208.1 464.3 244.8 453.2 259.1 446.6C261.4 430.6 267.9 419.5 275.1 412.9C219.2 406.7 162.8 398.6 162.8 302.4C162.8 274.9 170.4 261.1 186.4 243.5C183.8 237 175.3 210.2 189 175.6C209.9 169.1 258 202.6 258 202.6C278 197 299.5 194.1 320.8 194.1C342.1 194.1 363.6 197 383.6 202.6C383.6 202.6 431.7 169 452.6 175.6C466.3 210.3 457.8 237 455.2 243.5C471.2 261.2 481 275 481 302.4C481 398.9 422.1 406.6 366.2 412.9C375.4 420.8 383.2 435.8 383.2 459.3C383.2 493 382.9 534.7 382.9 542.9C382.9 549.4 387.5 557.3 400.2 555C500.2 521.8 568 426.9 568 316C568 177.3 455.5 72 316.8 72zM169.2 416.9C167.9 417.9 168.2 420.2 169.9 422.1C171.5 423.7 173.8 424.4 175.1 423.1C176.4 422.1 176.1 419.8 174.4 417.9C172.8 416.3 170.5 415.6 169.2 416.9zM158.4 408.8C157.7 410.1 158.7 411.7 160.7 412.7C162.3 413.7 164.3 413.4 165 412C165.7 410.7 164.7 409.1 162.7 408.1C160.7 407.5 159.1 407.8 158.4 408.8zM190.8 444.4C189.2 445.7 189.8 448.7 192.1 450.6C194.4 452.9 197.3 453.2 198.6 451.6C199.9 450.3 199.3 447.3 197.3 445.4C195.1 443.1 192.1 442.8 190.8 444.4zM179.4 429.7C177.8 430.7 177.8 433.3 179.4 435.6C181 437.9 183.7 438.9 185 437.9C186.6 436.6 186.6 434 185 431.7C183.6 429.4 181 428.4 179.4 429.7z"
+                    class="social"
+                  />
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <a href="mailto:daibertdiego@gmail.com">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                  <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                  <path
+                    d="M112 128C85.5 128 64 149.5 64 176C64 191.1 71.1 205.3 83.2 214.4L291.2 370.4C308.3 383.2 331.7 383.2 348.8 370.4L556.8 214.4C568.9 205.3 576 191.1 576 176C576 149.5 554.5 128 528 128L112 128zM64 260L64 448C64 483.3 92.7 512 128 512L512 512C547.3 512 576 483.3 576 448L576 260L377.6 408.8C343.5 434.4 296.5 434.4 262.4 408.8L64 260z"
+                    class="social"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <img src="images/Rosto_color.jpeg" alt="Rosto" />
+      </article>
+    </div>
+
+    <div class="wrapper">
+      <main>
+        <h2>Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <div class="text">
+              <h3>Vault</h3>
+              <p>
+                A comprehensive sports management platform built from scratch to
+                manage clubs, players, coaches, referees, and directors for
+                futsal competitions worldwide. Features RESTful APIs handling
+                B2B event integrations with real-time points and rankings across
+                multiple concurrent tournaments. Integrated AI-powered document
+                verification system automatically validates player registration
+                documents, reducing manual review time by 80%. Supports
+                multi-role authentication with family account linking for minor
+                players.
+              </p>
+              <p>
+                Deployed with containerized microservices achieving 99.9% uptime
+                during peak tournament seasons serving 5,000+ active users.
+                Includes tournament generation algorithm with constraint-based
+                scheduling, automatic referee assignments, and real-time match
+                updates. Built real-time gamification engine tracking 15+ player
+                statistics with live leaderboards, increasing platform
+                engagement by 65%.
+              </p>
+              <p>
+                Created Progressive Web App digital scoreboard enabling referees
+                to manage matches entirely from tablets/smartphones, eliminating
+                need for 3 staff members per event. Features payment processing
+                supporting recurring memberships, event registration fees, and
+                family account billing with automated invoice generation.
+              </p>
+              <ul>
+                <li>Golang</li>
+                <li>Angular</li>
+                <li>Turso</li>
+                <li>AWS</li>
+                <li>Docker</li>
+              </ul>
+            </div>
+            <img src="images/vault.png" alt="Vault" />
+          </article>
+
+          <article class="project">
+            <div class="text">
+              <h3>Healthcare Data Quality Engine</h3>
+              <p>
+                A streaming-based data quality engine that applies configurable,
+                reusable validation rules to healthcare data in motion,
+                replacing hard-coded checks scattered across 20+ legacy data
+                pipelines. Designed rule engine supporting 50+ validation types
+                including null checks, range validation, format verification,
+                and cross-field consistency, configurable per business unit to
+                enable non-technical analysts to define quality checks.
+              </p>
+              <p>
+                Reduced data quality issue resolution time by 94% from 8 hours
+                to 30 minutes by migrating from manual iteration through raw
+                messages to automated real-time stream processing, capturing
+                validation failures at ingestion with full data lineage
+                tracking. Implemented automated metrics collection pipeline
+                streaming validation results for ingestion with dashboards
+                enabling analysts to identify patterns across 10M+ daily records
+                and proactively collaborate with third-party vendors.
+              </p>
+              <p>
+                Improved data quality enabled more accurate price predictions
+                and better patient experience when users transition between
+                healthcare providers.
+              </p>
+              <ul>
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Kafka Streams</li>
+                <li>Snowflake</li>
+                <li>Grafana</li>
+              </ul>
+            </div>
+            <img src="images/optum.jpeg" alt="Healthcare" />
+          </article>
+
+          <article class="project">
+            <div class="text">
+              <h3>Financial Data Pipeline</h3>
+              <p>
+                Enhanced ELT processes for financial data, developing and
+                maintaining robust data models to streamline data workflows.
+                Implemented comprehensive unit tests to ensure data integrity
+                and accuracy across all transformation stages.
+              </p>
+              <p>
+                Provided critical support for successful production deployments,
+                improving overall system performance and reliability for
+                financial reporting systems.
+              </p>
+              <ul>
+                <li>DBT</li>
+                <li>Snowflake</li>
+                <li>SQL</li>
+              </ul>
+            </div>
+            <img src="images/chs.jpeg" alt="CHS" />
+          </article>
+
+          <article class="project">
+            <div class="text">
+              <h3>GAT - Vulnerability Management Platform</h3>
+              <p>
+                A comprehensive vulnerability management platform serving
+                enterprise clients across telecom, automotive, aerospace, and
+                financial sectors. Led architectural migration from monolithic
+                stack to microservices architecture with event streaming, search
+                capabilities, and modern authentication.
+              </p>
+              <p>
+                Built end-to-end vulnerability management workflow automating
+                ingestion, deduplication, task creation, assignment, resolution
+                tracking, and recurrence detection, reducing manual triage from
+                2 hours to 5 minutes per scan. Integrated REST APIs with major
+                vulnerability scanners and developed custom parser for manual
+                uploads, enabling clients to ingest vulnerabilities through
+                automated integrations, manual file uploads, or in-house cyber
+                security analysis tools.
+              </p>
+              <p>
+                Implemented event-based vulnerability ingestion pipeline
+                enabling real-time assessment of enterprise security posture
+                from first login without requiring external scanner
+                integrations. Implemented automated vulnerability lifecycle
+                tracking triggering notifications when previously resolved
+                vulnerabilities reappeared, reducing mean time to remediation by
+                92% from 30 days to 2.4 days.
+              </p>
+              <p>
+                Enhanced security team efficiency by 55% through automated task
+                prioritization based on CVSS scores, asset criticality, and
+                exploit availability, eliminating manual spreadsheet-based
+                tracking workflows.
+              </p>
+              <p>
+                Drove product improvements over 6+ years based on client
+                feedback and usage patterns, contributing to securing the
+                company's first million-dollar enterprise contract.
+              </p>
+              <ul>
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Angular</li>
+                <li>MongoDB</li>
+                <li>Kafka</li>
+                <li>Elasticsearch</li>
+              </ul>
+            </div>
+            <img src="images/gat.png" alt="GAT" />
+          </article>
+
+          <article class="project">
+            <div class="text">
+              <h3>Enterprise Solutions for Financial Services</h3>
+              <p>
+                Contributed to multiple enterprise projects for Brazil's largest
+                private bank, including judicial process management system,
+                credit card and insurance sales management platforms, and mobile
+                health declaration system for one of Brazil's largest health
+                insurance groups.
+              </p>
+              <p>
+                Assisted in designing software architecture during early stages
+                of mobile development utilizing emerging technologies despite
+                limited documentation and use cases. Successfully delivered
+                products from start to finish, marking first complete project
+                lifecycle involvement.
+              </p>
+              <ul>
+                <li>Java</li>
+                <li>Primefaces</li>
+                <li>jQuery Mobile</li>
+              </ul>
+            </div>
+            <img src="images/neki.webp" alt="GAT" />
+          </article>
+        </div>
+      </main>
+    </div>
+
+    <div class="wrapper">
+      <footer>
+        <div class="footer-text">
+          <div class="footer-text-box">
+            <h2 class="footer-title">Certifications</h2>
+            <ul>
+              <li>Confluent Certified Developer for Apache Kafka - 2023</li>
+              <li>SnowPro Core Certification - 2023</li>
+              <li>Machine Learning Technician Certification - 2020</li>
+              <li>Young Talents in IT - Formation of Java Developers - 2012</li>
+            </ul>
+          </div>
+
+          <div class="footer-text-box">
+            <h2 class="footer-title">Extra Curricular Activities</h2>
+            <h4>Taekwondo Athlete:</h4>
+            <ul>
+              <li>
+                Competed in regional, state, national and international-level
+                competitions
+              </li>
+              <li>14x State Champion</li>
+              <li>4x National Champion</li>
+              <li>3x Member of Brazilian National Team</li>
+            </ul>
+          </div>
+        </div>
+        <h2 class="footer-title">Contact</h2>
+        <ul class="icons">
+          <li>
+            <a
+              href="https://www.linkedin.com/in/diego-daibert/"
+              target="_blank"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                <path
+                  d="M160 96C124.7 96 96 124.7 96 160L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 160C544 124.7 515.3 96 480 96L160 96zM165 266.2L231.5 266.2L231.5 480L165 480L165 266.2zM236.7 198.5C236.7 219.8 219.5 237 198.2 237C176.9 237 159.7 219.8 159.7 198.5C159.7 177.2 176.9 160 198.2 160C219.5 160 236.7 177.2 236.7 198.5zM413.9 480L413.9 376C413.9 351.2 413.4 319.3 379.4 319.3C344.8 319.3 339.5 346.3 339.5 374.2L339.5 480L273.1 480L273.1 266.2L336.8 266.2L336.8 295.4L337.7 295.4C346.6 278.6 368.3 260.9 400.6 260.9C467.8 260.9 480.3 305.2 480.3 362.8L480.3 480L413.9 480z"
+                  class="social"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://github.com/daibertdiego" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                <path
+                  d="M237.9 461.4C237.9 463.4 235.6 465 232.7 465C229.4 465.3 227.1 463.7 227.1 461.4C227.1 459.4 229.4 457.8 232.3 457.8C235.3 457.5 237.9 459.1 237.9 461.4zM206.8 456.9C206.1 458.9 208.1 461.2 211.1 461.8C213.7 462.8 216.7 461.8 217.3 459.8C217.9 457.8 216 455.5 213 454.6C210.4 453.9 207.5 454.9 206.8 456.9zM251 455.2C248.1 455.9 246.1 457.8 246.4 460.1C246.7 462.1 249.3 463.4 252.3 462.7C255.2 462 257.2 460.1 256.9 458.1C256.6 456.2 253.9 454.9 251 455.2zM316.8 72C178.1 72 72 177.3 72 316C72 426.9 141.8 521.8 241.5 555.2C254.3 557.5 258.8 549.6 258.8 543.1C258.8 536.9 258.5 502.7 258.5 481.7C258.5 481.7 188.5 496.7 173.8 451.9C173.8 451.9 162.4 422.8 146 415.3C146 415.3 123.1 399.6 147.6 399.9C147.6 399.9 172.5 401.9 186.2 425.7C208.1 464.3 244.8 453.2 259.1 446.6C261.4 430.6 267.9 419.5 275.1 412.9C219.2 406.7 162.8 398.6 162.8 302.4C162.8 274.9 170.4 261.1 186.4 243.5C183.8 237 175.3 210.2 189 175.6C209.9 169.1 258 202.6 258 202.6C278 197 299.5 194.1 320.8 194.1C342.1 194.1 363.6 197 383.6 202.6C383.6 202.6 431.7 169 452.6 175.6C466.3 210.3 457.8 237 455.2 243.5C471.2 261.2 481 275 481 302.4C481 398.9 422.1 406.6 366.2 412.9C375.4 420.8 383.2 435.8 383.2 459.3C383.2 493 382.9 534.7 382.9 542.9C382.9 549.4 387.5 557.3 400.2 555C500.2 521.8 568 426.9 568 316C568 177.3 455.5 72 316.8 72zM169.2 416.9C167.9 417.9 168.2 420.2 169.9 422.1C171.5 423.7 173.8 424.4 175.1 423.1C176.4 422.1 176.1 419.8 174.4 417.9C172.8 416.3 170.5 415.6 169.2 416.9zM158.4 408.8C157.7 410.1 158.7 411.7 160.7 412.7C162.3 413.7 164.3 413.4 165 412C165.7 410.7 164.7 409.1 162.7 408.1C160.7 407.5 159.1 407.8 158.4 408.8zM190.8 444.4C189.2 445.7 189.8 448.7 192.1 450.6C194.4 452.9 197.3 453.2 198.6 451.6C199.9 450.3 199.3 447.3 197.3 445.4C195.1 443.1 192.1 442.8 190.8 444.4zM179.4 429.7C177.8 430.7 177.8 433.3 179.4 435.6C181 437.9 183.7 438.9 185 437.9C186.6 436.6 186.6 434 185 431.7C183.6 429.4 181 428.4 179.4 429.7z"
+                  class="social"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a href="mailto:daibertdiego@gmail.com">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                <path
+                  d="M112 128C85.5 128 64 149.5 64 176C64 191.1 71.1 205.3 83.2 214.4L291.2 370.4C308.3 383.2 331.7 383.2 348.8 370.4L556.8 214.4C568.9 205.3 576 191.1 576 176C576 149.5 554.5 128 528 128L112 128zM64 260L64 448C64 483.3 92.7 512 128 512L512 512C547.3 512 576 483.3 576 448L576 260L377.6 408.8C343.5 434.4 296.5 434.4 262.4 408.8L64 260z"
+                  class="social"
+                />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </footer>
+    </div>
+  </body>
+</html>
